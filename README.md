@@ -1,4 +1,4 @@
-- Hi, I’m Erick 👋 (@ChapY-Gt)
+- Hi, I’m Erick 👋 (@ChapY_Gt)
 - Interested in sports, books, traveling and much more.
 - Currently learning Web Development but also some Computer Science.
 - Always looking to collaborate on any project that will make me grow and learn.
